@@ -1,6 +1,5 @@
 # Predicting blood glucose level
 
-<a href"https://github.com/GEOFREY323/ML-models.git">
 This is an end_to_end project in the health domain. A REGRESSION MODEL  is trained to to detect the glucose level of a human based on his/her BMI( Body Mass Index)
 it has been train with features like Blood pressure,BMI, blood sugar level, skin thickness insulin, Diabetes per degree function.
 
